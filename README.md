@@ -1,6 +1,6 @@
 # Assignment 2 — Case 4: Build-A-LLM
 
-Practical evidence package prepared for GitHub. Repository publication and sharing its link remain pending. The original requirements.html is the source of truth. Exact supplied prompts are preserved in instructor_prompts.json.
+Practical evidence package published at https://github.com/bartalkleinolsen/Case4_Deliverables. All seven sections contain evidence or explicitly documented limitations. The original requirements.html is the source of truth. Exact supplied prompts are preserved in instructor_prompts.json.
 
 | Section | Evidence and status |
 | --- | --- |
@@ -40,7 +40,7 @@ For the independent arithmetic check, run 06_hallucinations_thinking_tools/verif
 
 ## Submission and participation
 
-Keep .venv, caches, __pycache__ and downloaded third-party model weights out of GitHub. The tiny model checkpoint is required exercise evidence and is included. No GitHub repository has been published. All seven sections now have evidence or explicitly documented limitations. Upload the clean repository files to GitHub and share its link with the instructor. The master Word document has not been changed.
+Keep .venv, caches, __pycache__ and downloaded third-party model weights out of GitHub. The tiny model checkpoint is required exercise evidence and is included. Public GitHub repository: https://github.com/bartalkleinolsen/Case4_Deliverables. All seven sections contain evidence or explicitly documented limitations. Use the public repository link above for submission. The master Word document has not been changed.
 
 Code and preparation were AI-assisted. The student supplied evidence of the actual local training/sampling run and local LM Studio model response. Remote comparisons were assistant-operated. No video viewing, manual tool use, independent code authorship or personal conceptual review is invented. Each section has a short LEARNING.md for explanation and business relevance. Anthropic and IBM resources in requirements.html remain exam preparation; no extra submission is required for them.
 
