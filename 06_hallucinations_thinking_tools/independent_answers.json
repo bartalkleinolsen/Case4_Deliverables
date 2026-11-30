@@ -1,0 +1,26 @@
+{
+  "provenance": "Independent Python execution; not a model response",
+  "interpretation": "Unsold means units never sold initially; returned units have no resale proceeds. Refunds use the discounted actual selling price.",
+  "bought": 1247,
+  "sold": 1035,
+  "returned": 72,
+  "unsold": 212,
+  "discounted_unit_price": "57.1120",
+  "sales": "59110.9200",
+  "refunds": "4112.0640",
+  "clearance_proceeds": "4536.80",
+  "purchase_cost": "48321.25",
+  "shipping_cost": "3553.95",
+  "fixed_cost": "6730",
+  "profit_unrounded": "930.4560",
+  "final_profit": "930.46",
+  "decimal_larger": "9.9",
+  "strawberry_r_count": 3,
+  "every_third_character": "Uqts",
+  "one_based_character_positions": [
+    1,
+    4,
+    7,
+    10
+  ]
+}

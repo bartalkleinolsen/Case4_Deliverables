@@ -1,0 +1,5 @@
+Actual local run completed by the student on Windows with Python 3.12.10 and CPU PyTorch. Training ran for 60.004 seconds (69.447 seconds including generation), across 5,127 updates. The first batch loss was 7.6625 and the final batch loss was 0.0624. These are training losses on different batches, not test accuracy. The saved samples show a transition from disconnected fragments to more fluent sequences, but the model still joins unrelated source topics.
+
+The sky prompt failed because token 17307 was absent from the compact training vocabulary. The fallback used the exact corpus sentence “The Vikings had ten runners run a time of 26:01 or faster.” and the prefix “The Vikings had”. It produced 100 outputs: 13 unique strings, with one string occurring 85 times. This indicates strong reproduction of training text, not proven generalization or factual understanding.
+
+Training changes model weights; inference samples text using fixed weights. Uploading an invoice to an assistant normally supplies inference context rather than retraining the model. In accounting, fluent text should therefore be checked against actual documents and calculations.

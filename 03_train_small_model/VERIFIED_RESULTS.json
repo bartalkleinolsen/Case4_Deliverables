@@ -1,0 +1,25 @@
+{
+  "section": 3,
+  "status": "Local training and sampling evidence verified; no rerun by assistant",
+  "checks_passed": [
+    "Uploaded scripts match supplied scripts after newline normalization",
+    "Corpus SHA-256 matches original corpus",
+    "Vocabulary matches exact observed o200k_base IDs",
+    "5127 contiguous training log rows",
+    "60.0038 training seconds",
+    "Fixed prefix and seed across 258 saved sample records",
+    "Samples at every 20 updates",
+    "All saved sample token IDs decode to saved text",
+    "100 numbered fallback completions",
+    "Fallback source sentence exists exactly in corpus",
+    "Loss PNG opens and validates",
+    "Checkpoint ZIP container passes CRC checks"
+  ],
+  "limitations": [
+    "Checkpoint tensors were not deserialized or re-executed",
+    "Training loss does not measure unseen-data accuracy",
+    "Sky sampling failed as documented"
+  ],
+  "fallback_unique_outputs": 13,
+  "fallback_most_frequent_count": 85
+}

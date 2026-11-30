@@ -1,0 +1,15 @@
+{
+  "checked_date": "2026-11-30",
+  "non_thinking": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "creator": "Hugging Face / HuggingFaceTB",
+    "documentation": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+    "note": "Instruction-tuned causal language model, without a dedicated thinking mode in this exercise."
+  },
+  "thinking": {
+    "model": "Qwen/Qwen3-0.6B",
+    "documentation": "https://huggingface.co/Qwen/Qwen3-0.6B",
+    "note": "Model card documents thinking enabled by default in the chat template; the app also detects thinking tags. Actual load status and responses must confirm operation."
+  },
+  "app_source": "https://huggingface.co/spaces/stanley-00/slm-testing/blob/main/app.py"
+}

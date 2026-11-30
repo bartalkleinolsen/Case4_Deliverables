@@ -1,0 +1,4 @@
+Prompt: Tell me a pelican joke.
+
+Actual response transcribed from the student screenshot:
+Bionic, the brain of an AI assistant has two nukes at its disposal and one more nuclear weapon to defend against.

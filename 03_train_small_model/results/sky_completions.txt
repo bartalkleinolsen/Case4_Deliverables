@@ -1,0 +1,2 @@
+NOT GENERATED: prompt 'The sky is' contains unseen token IDs: [17307].
+Run: python 03_train_small_model/sample.py corpus

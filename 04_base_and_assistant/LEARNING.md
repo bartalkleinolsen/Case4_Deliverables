@@ -1,0 +1,9 @@
+Actual experiment: used the API of the instructor’s exact SLM Testing app, with Use GPU=false, base model in Completion mode and instruct model in Chat mode. Both required prompts were repeated three times for both models. The raw records preserve prompts, settings, requested model names, load confirmations, responses and CPU generation status. The loader initially reported CUDA, but inference explicitly used CPU as confirmed by each returned generation status.
+
+The base model continued the arithmetic question into exam-like text and gave incorrect answers. The instruct model responded conversationally but also made mathematical errors. All three Paris outputs were saved for each model; they include repetition and inaccurate or incomplete material. Assistant post-training changes response behaviour, not a guarantee of truth.
+
+The sky question was tested both alone and after two short Human/Assistant examples. The formatted conversation elicited an answer beginning with a false cloudy-sky explanation. Thus providing a conversational pattern is not the same as training an assistant or ensuring factual accuracy.
+
+The 2020 and 2026 Nobel completions named incorrect laureates. Primary-source reference names and URLs are stored in knowledge_reference.json. An old event can also be hallucinated; a wrong answer alone does not identify a precise training cutoff. Fresh evidence is needed for current business claims. Business application: choose an instruct model for customer support, but retrieve real company information and verify financial answers.
+
+This was assistant-operated remote inference; no student browser clicks or video viewing are claimed. The app is a shared service, so model identity is supported by requested IDs and load confirmations rather than direct access to remote weights. Each response was limited to 256 generated tokens; long lists may be truncated.

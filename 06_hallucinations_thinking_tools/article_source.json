@@ -1,0 +1,12 @@
+{
+  "source": "http://www.fdin.org.uk/2012/01/kraft-launches-new-philadelphia-with-cadbury/",
+  "archive": "01_training_data/fineweb_sample.json row_idx=6",
+  "description": "Archived FineWeb article excerpt, not a claim that the current live page was retrieved",
+  "reference_answers": [
+    "\u00a310 million first-year sales",
+    "1 February",
+    "160g tub and 120g four-pack of mini tubs",
+    "\u00a31.62 for either format",
+    "\u00a33.2 million marketing budget in 2012"
+  ]
+}

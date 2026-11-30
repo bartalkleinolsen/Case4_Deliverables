@@ -1,0 +1,1 @@
+Completed by student. See local_model.png, local_response.txt and local_run.json. The requested joke was not successfully produced; the actual unrelated response is preserved as evidence. No generated or edited screenshot was used.

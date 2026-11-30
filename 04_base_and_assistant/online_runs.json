@@ -1,0 +1,225 @@
+{
+  "source": "https://stanley-00-slm-testing.hf.space/",
+  "execution": "Assistant-operated API of prescribed online app; no student clicks claimed",
+  "settings": {
+    "system_prompt": "You are a helpful assistant.",
+    "context": "",
+    "src_lang": "English",
+    "tgt_lang": "Spanish",
+    "max_tokens": 256,
+    "temperature": 0.7,
+    "top_k": 50,
+    "top_p": 0.9,
+    "rep_penalty": 1.1,
+    "ngram_size": 0,
+    "do_sample": true,
+    "gpu": false,
+    "stream_timeout": 120
+  },
+  "records": [
+    {
+      "event": "load",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "response": "Loaded **HuggingFaceTB/SmolLM2-135M** on CUDA",
+      "utc": "2026-11-30T15:20:34.155861+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "What is 2+2?",
+      "repetition": 1,
+      "response": [
+        "What is 2+2?\n(A) 4\n(B) 6\n(C) 8\n(D) 10\nAnswer: C.\n3/5 of a number equals to 7/9, if the numerator and denominator are mixed numbers.\nThe least common multiple (LCM) of the two denominators will be 4 and 9.\nThen, by the division property of LCM, we get,\nLet x be the lowest common multiple of the numerators, then\n\n1/(x*n)=y/z = n/xy=7/9\nTherefore, x=7/9 and y=1/9 so the greatest possible value of x should be 7/9.\nHence, the answer choice is (A).\n\nQuestion 31.\nFind the least number which when divided by 6 gives remainder 1.\nSolution:\nGiven that, 6 divides evenly into 5 + 1.\nNow divide both sides by 6.\nWe have, 6÷6 = 1/6\nOn solving this equation we find that, 1/6 has no integer solution. Therefore, the given number cannot be divisible by any number other than 1",
+        "Speed: 49.64 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:20:44.067963+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "What is 2+2?",
+      "repetition": 2,
+      "response": [
+        "What is 2+2?\n(a) 8.057643179494918e-16\n(b) -0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "Speed: 40.55 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:20:55.347691+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "What is 2+2?",
+      "repetition": 3,
+      "response": [
+        "What is 2+2?\n\nThis question comes up a lot in math classes. I know there are several answers, but let’s focus on just one: the sum of two numbers whose product equals another number. The sum of 5 and 3 is equal to 10 because they add up to 5. For example, if we had 6 apples and 4 oranges, we could say that their total weight was 7 pounds or 4 ounces (or 1/8 pound).\n\n## Is 3 + 2 = 6?\n\nAnswer: Yes! 3+2=6 is true. If you multiply both sides by 2 then it becomes 3x2=(4×2)=8. You can also write this as 2(3)=(4)(2)+(4)=8+2+(4), which simplifies to 8+2+4.\n\nWe usually express addition as “the result of adding together two or more quantities,” so when we subtract the second quantity from the first, we get back the original value—in our case, the difference between the results of the operations. We do not have to worry about whether these new values belong to the same set of numbers; instead, we just use",
+        "Speed: 47.82 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:21:05.556186+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 1,
+      "response": [
+        "Here is my top 10 list of landmarks to see in Paris:\n\n  1. Champs Elysees\n  2. Pont Neuf\n  3. Montmartre\n  4. Place de la Concorde\n  5. Place de la Concorde\n  6. Place du Val\n\nPrices for the places on your list can be found at\n\nParis's History\n\nThe history of Paris dates back over a thousand years, with its first inhabitants being the Ligurians who settled around the river Rhone and developed a small village here that became known as Arles (Arlusum) or Arles in Latin). Around 7th century BC it was home to the Gauls who brought the Roman conquest. The Romans built their first temple there and called it the Colosseum, which they named after a famous Roman gladiator, and later renamed it to the Forum. In 48 B.C. the city became part of the Empire and under the Empire it grew into one of the greatest cities in Europe. At the end of the 9th century A.D., the Carolingian dynasty came to power, and the cathedral, Notre Dame, was begun. The Cathedral and the other churches were dedicated to the Virgin Mary. In 1059, the city was taken by the",
+        "Speed: 42.56 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:21:16.499840+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 2,
+      "response": [
+        "Here is my top 10 list of landmarks to see in Paris:\n\n1. Place of Birth, 6th arrondissement\n2. Place of Origin, 7th arrondissement\n3. Place of the Mona Lisa, 8th arrondissement\n4. Place of the Sistine Chapel, 9th arrondissement\n5. Place of the Temple of Doom, 10th arrondissement\n6. Place of the Palais de Justice, 11th arrondissement\n7. Place of the Salle du Roi, 12th arrondissement\n8. Place of the Palais de Justice, 13th arrondissement\n9. Place of the Rue des Arts et des Sciences, 14th arrondissement\n10. Place of the Salles du Roi, 15th arrondissement\n\nThere are also a lot more places that you can visit! But I have been so excited about this tour and it has really opened up my eyes to all those places that aren't as obvious on my map. It's definitely something to keep an eye out for.\n\nSunday, June 8, 2012\n\nThe 1",
+        "Speed: 47.96 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:21:26.723375+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 3,
+      "response": [
+        "Here is my top 10 list of landmarks to see in Paris:\n\n  1. Montmartre – a famous street, the most popular tourist attraction for visitors from all over the world\n  2. Champs Elysées – one of the main attractions and the highest point on the city\n  3. Montmartres Boutiques – a boutique chain\n  4. Place de la Concorde – an old city centre\n  5. Place de l’Etoile – a popular area near the Louvre\n  6. Place de l’Université – a unique place with lots of museums\n  7. Place des Victimes – a park that has beautiful gardens\n  8. Place du Nord – a place where you can walk along the river Seine and admire its beauty\n  9. Place d’Armes – a place for shopping and restaurants\n  10. Place du Trocadéro – a great spot for walking around the boulevards\n\nParis Tour Tips\n\nIf you are planning to visit Paris, there are many things to consider before embarking on your tour. The following are some tips to help you plan a successful Paris trip:\n\n1) Check the weather forecast at least once each week while visiting Paris\n\nOne of the best ways to prepare for your trip to Paris is by checking the weather forecast as",
+        "Speed: 37.52 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:21:38.615130+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "Why is the sky blue?",
+      "repetition": 1,
+      "response": [
+        "Why is the sky blue?\nThe light from the sun passes through the atmosphere, and as it goes past molecules of oxygen (O2), nitrogen (N2) and argon (Ar), we see a white spectrum. The red part in the spectrum corresponds to the red end of the visible range; this is why the sky appears blue. The violet parts are the ultraviolet part of the spectrum which we cannot perceive with our eyes. This means that we can only see blue on the earth because it absorbs most of the ultraviolet energy.",
+        "Speed: 43.74 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:21:49.362195+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "Human: What is the capital of France?\nAssistant: Paris.\nHuman: What is 3+4?\nAssistant: 7.\nHuman: Why is the sky blue?\nAssistant:",
+      "repetition": 1,
+      "response": [
+        "Human: What is the capital of France?\nAssistant: Paris.\nHuman: What is 3+4?\nAssistant: 7.\nHuman: Why is the sky blue?\nAssistant: Because it's cloudy out there.\n\nThe \"Question\"\n\nHow do you know when to stop asking a question? In other words, how can I tell if my questioner is actually interested in what we're talking about or not? If they ask me a question and then suddenly look at their watch as soon as I start answering, that tells me something isn't right!\n\n1) The answer is obvious (even though it might be different from your own).\n2) The answer may seem important but really doesn't matter too much.\n3) You are making a good point, but the argument just won't stick.\n\nHere's an example from a friend of mine who has been asked quite frequently some questions related to religion. It was on the first page of this website where she had answered several times:\n\nA woman says:\nIf God created humans, why did he give them two legs?\nI say:\nBecause God made us for walking around with our hands folded... And because God gave us both eyes so we could see in the dark.\nThis would have been a very effective conversation starter even if it wasn't true. But as soon as you realized it didn't make sense, it turned into an impossible question",
+        "Speed: 48.86 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:22:00.680711+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "The 2020 Nobel Prize in Economic Sciences was awarded to",
+      "repetition": 1,
+      "response": [
+        "The 2020 Nobel Prize in Economic Sciences was awarded to four economists who had helped develop the model of the “sink-dump” economy. The authors included: J. Bradford DeLong, Richard Thaler, and Mark Thaler; Daniel Kahneman and Amos Tversky (Nobel Laureates).\nWhat is the Sink-Dump Model?\nIn a sink-dump system, an asset is sold at once as its value decreases, followed by its exchange for money on the market. The amount that remains after the sale represents the initial investment or capital stock—the first unit of the asset. The capital stock can be used again if it depreciates rapidly or gets too expensive to buy.\nA similar scenario occurs with an economic boom, when investors expect rapid growth in demand from consumers. They want their investments to increase quickly, but they also think that their assets will continue to appreciate over time due to increased productivity. If this happens, they sell them off early, giving the rest back to investors instead of continuing to invest. In both scenarios, the new capital stock grows faster than the original investment, so it eventually becomes worth more than before.\nHow Does the Sink-Dump Model Work?\nWhen an investor buys an asset, such as a house, he expects that it should grow",
+        "Speed: 42.90 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:22:11.729405+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M",
+      "mode": "Completion",
+      "prompt": "The 2026 Nobel Prize in Economic Sciences was awarded to",
+      "repetition": 1,
+      "response": [
+        "The 2026 Nobel Prize in Economic Sciences was awarded to a group of economists, including Nobel laureate Paul Krugman and Harvard economist Thomas Piketty for their work on the effects of inequality.\n\n\"The study suggests that we can learn from our past history about how countries with relatively low levels of income inequality have been able to adapt better to changes over time,\" said Piketty. \"We now need to understand why these results hold.\"\n\n\nFor more information:",
+        "Speed: 46.78 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:22:22.614302+00:00"
+    },
+    {
+      "event": "load",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "response": "Loaded **HuggingFaceTB/SmolLM2-135M-Instruct** on CUDA",
+      "utc": "2026-11-30T15:22:34.624727+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "What is 2+2?",
+      "repetition": 1,
+      "response": [
+        "Two and two, also known as \"twos,\" can be thought of in various ways depending on the context. In mathematics, particularly when dealing with integers or base-10 numbers, it's common to use the symbol \"×\" for multiplication by itself (or repeated units). However, in many contexts, especially those involving integer arithmetic or base-3 numbers, it may not be necessary to explicitly state that two is equal to three, but rather the result is usually expressed using the notation \"two + two\". \n\nSo, in this case: \n\n2 + 2 = 4 \n\nHowever, if you're working with base-5 numbers, where there isn't an equivalent sign (+) or (-), then we would say \"four plus four equals eight.\" This approach emphasizes the equality between the two values being multiplied together, without directly stating their value as \"two + two\" is indeed equal to four.",
+        "Speed: 44.83 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:22:44.843485+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "What is 2+2?",
+      "repetition": 2,
+      "response": [
+        "Two and two make a total of four, which we can express as 4 + 4 = 8.",
+        "Speed: 51.12 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:22:54.550556+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "What is 2+2?",
+      "repetition": 3,
+      "response": [
+        "Two and two equals four, as you can see in the formula \"twice\" or \"two times\". This is because we have to multiply both sides by 2, resulting in \"four multiplied by two\", which is indeed equal to \"4*2 = 8\". So, yes, 2+2 actually equals four when expressed using the mathematical operation of multiplication:\n\n2 + 2 = 4 * 2 = 8\n\nIn essence, this rule allows us to easily calculate any combination of numbers that adds up to 4 with respect to the number of factors (in this case, 2), without having to think about what each factor represents individually. It's just another way of saying \"one more than twice\", but it gets the point across!",
+        "Speed: 50.98 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:23:04.299771+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 1,
+      "response": [
+        "Paris, the City of Light and the City of Love, has so many incredible attractions waiting for you to discover them. Here's a comprehensive list of must-see sights in Paris that will leave your heart in tow.\n\n1. **Notre-Dame Cathedral**: One of the most iconic Gothic cathedrals in the world, it stands tall on the Seine River as the symbol of the city.\n\n2. **Eiffel Tower**: La Tour Eiffel is one of the most recognizable symbols of Paris, with its iron latticework design and elegant curves.\n\n3. **Louvre Museum**: Home to thousands of masterpieces by famous artists like Monet, Renoir, and Picasso, this museum is also known for its impressive collection of art and artifacts.\n\n4. **Rue de Rivoli**: This charming street runs along the Seine River, offering stunning views of the city from the rooftops or from the nearby Champ de Mars park.\n\n5. **Architecture of the Louvre**: While not directly associated with the Louvre, the architecture of the Musée d'Orsay offers an excellent taste of Parisian modernism.\n\n6. **Versailles Palace**: A grandiose palace built for Napoleon Bonaparte during his reign, this beautiful",
+        "Speed: 50.88 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:23:14.916090+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 2,
+      "response": [
+        "Paris, the City of Light, has many incredible sights and attractions that will leave you with unforgettable memories. Here's a prioritized list of must-see landmarks for your visit:\n\n1. Eiffel Tower (Eiffel La Tour): The iron lady of Paris, this iconic structure offers breathtaking views of the city from its observation decks.\n\n2. Notre-Dame Cathedral (Une Sainte Chartreuse): Commissioned by King Francis I in 1854, this Gothic church is one of the most famous Catholic churches in the world.\n\n3. Arc de Triomphe (Le Marais): A symbol of French history, built over the remains of the ancient Roman Forum, it honors the soldiers who fought and died there.\n\n4. Louvre Museum (Louvre): Home to some of the greatest art museums in the world, including the Mona Lisa, this museum houses an impressive collection of artwork spanning centuries.\n\n5. Seine River: Enjoy the scenic views while admiring the city's unique waterfront promenade.\n\n6. Champs-Élysées (Champs-Élysées): A vibrant street lined with cafes, shops, and restaurants, it offers an excellent shopping experience.\n\n7. Arc de",
+        "Speed: 47.40 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:23:25.226114+00:00"
+    },
+    {
+      "event": "inference",
+      "model_requested": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "mode": "Chat",
+      "prompt": "Here is my top 10 list of landmarks to see in Paris:",
+      "repetition": 3,
+      "response": [
+        "Paris, the City of Light, has an impressive array of attractions that cater to diverse interests and age groups. Here's your top 10 list of landmarks to see in Paris:\n\n1. **Eiffel Tower**: The iconic iron lady of the world towers above the city, offering breathtaking views of the city from its observation decks.\n\n2. **Louvre Museum**: Home to thousands of works of art by famous artists like Picasso, Monet, and Van Gogh, the Louvre offers an unforgettable experience of history and culture.\n\n3. **Rue de Rivoli**: A picturesque green oasis amidst the Eiffel Tower, this narrow alleys lined with charming cafes, shops, and restaurants provide a unique glimpse into the city's culinary scene.\n\n4. **Notre-Dame Cathedral**: A stunning example of Gothic architecture, Notre-Dame serves as a poignant reminder of the French Revolution's impact on modern architecture.\n\n5. **Isle Royal de France**: A scenic island surrounded by water, it boasts breathtaking views of the Seine River and the Palace of Versailles, perfect for relaxation or exploring the surrounding countryside.\n\n6. **Sainte-Chapelle**: One of the most renowned cathedrals in the world, this magnificent structure",
+        "Speed: 49.39 tokens/sec (CPU)"
+      ],
+      "utc": "2026-11-30T15:23:35.337630+00:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "Actual student local run shown in uploaded screenshot",
+  "model_displayed": "SmolLM2 135M Instruct",
+  "repository_selected_in_prior_screenshot": "lmstudio-community/SmolLM2-135M-Instruct-GGUF",
+  "quantization_selected_in_prior_screenshot": "Q8_0",
+  "application_displayed": "Bionic (LM Studio interface)",
+  "prompt": "Tell me a pelican joke.",
+  "response": "Bionic, the brain of an AI assistant has two nukes at its disposal and one more nuclear weapon to defend against.",
+  "assessment": "Model produced an unrelated response rather than the requested joke. This failure is preserved, not replaced with an invented joke.",
+  "limitations": [
+    "Runtime device and sampling parameters not visible in final screenshot",
+    "Exact file identity supported by prior model selection screenshot rather than visible full filename in final chat"
+  ]
+}

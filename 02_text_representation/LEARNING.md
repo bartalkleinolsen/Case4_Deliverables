@@ -1,0 +1,1 @@
+Actual preparation: encoded the opening sentence as UTF-8 bits/bytes and the full corpus as o200k_base token IDs. All representations round-trip. Tokens are units the model processes, not necessarily whole words, and token IDs are not model weights. Business example: report length and language affect context use and token costs.
